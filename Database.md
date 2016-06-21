@@ -4,9 +4,9 @@
 
 
 
-### Origin
+### Origin and extraction tools
 
-Git data is derived from the following repositories of [QT-project](https://github.com/qtproject)
+Git data was derived from the following repositories of [QT-project](https://github.com/qtproject) using GitStats generator of TomGi <https://github.com/tomgi/git_stats>.
   
 * education-course-materials
 * installer-framework
