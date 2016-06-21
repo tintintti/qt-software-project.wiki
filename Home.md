@@ -1,5 +1,6 @@
 Welcome to the qt-software-project wiki!
 
+[Installation guide](https://github.com/tintintti/qt-software-project/wiki/Installation)
 
 # LICENSE
 
