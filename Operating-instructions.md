@@ -1,1 +1,3 @@
 # Operating instructions
+
+press buttons
