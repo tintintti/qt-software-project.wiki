@@ -51,105 +51,105 @@ Data from Qt's forum (forum.qt.io) is downloaded via the forum's API. The class 
 Git data was derived from the following repositories of [QT-project](https://github.com/qtproject) using GitStats generator of TomGi <https://github.com/tomgi/git_stats>.
   
 * education-course-materials
-* installer-framework
-* learning-guides
-* ministro
-* mt-cross-tools
-* playground-alignedtimer
-* playground-mimetypes
-* playground-qt-creator-plugin-gammaray
-* playground-qt-creator-plugin-scripting
-* playground-qtaudio3d
-* playground-qtjsonstream
-* playground-qtmirserver
-* playground-qtmock-ng
-* playground-qtprocessmanager
-* playground-qtqmlandroid
-* playground-qtremoteobjects
-* playground-qtsystemtest
-* playground-scenegraph
-* playground-uihelpers
-* pyside-apiextractor
-* pyside-generatorrunner
-* pyside-pyside
-* pyside-pyside-setup
-* pyside-pyside-tools
-* pyside-shiboken
-* qlalr
-* qt
-* qt-apps-gammaray-plugin-qtivi
-* qt-apps-neptune-appstore
-* qt-apps-neptune-ui
-* qt-apps-qmllive
-* qt-apps-snowshoe
-* qt-creator
-* qt-labs-cinematic3d
-* qt-labs-gimp-qmlexporter
-* qt-labs-jira2gv
-* qt-labs-jom
-* qt-labs-messagingframework
-* qt-labs-photoshop-qmlexporter
-* qt-labs-qbs
-* qt-labs-qml-presentation-system
-* qt-labs-qsettings-refactor
-* qt-labs-qt3d-editor
-* qt-labs-qt5-everywhere-demo
-* qt-labs-qtaddonmimetype
-* qt-labs-qtd3d12window
-* qt-labs-qtest-qml
-* qt-labs-qtquickcl
-* qt-labs-qtscriptgenerator
-* qt-labs-qtsensehat
-* qt-labs-talk-schedule
-* qt-labs-umlquick
-* qt-labs-vstools
-* qt-labs-weather-app
-* qt-mobility
-* qt-solutions
-* qt3d
-* qt5
-* qtactiveqt
-* qtandroidextras
-* qtapplicationmanager
-* qtbase
-* qtcanvas3d
-* qtcharts
-* qtchooser
-* qtconnectivity
-* qtdatavis3d
-* qtdeclarative
-* qtdeclarative-render2d
-* qtdeclarative-testsuites
-* qtdoc
-* qtdocgallery
-* qtenginio
-* qtfeedback
-* qtftp
-* qtgamepad
-* qtgraphicaleffects
-* qthttp
-* qtimageformats
-* qtivi
-* qtjsbackend
-* qtjsondb
-* qtlocation
-* qtmacextras
-* qtmodeling
-* qtmultimedia
-* qtopcua
-* qtpim
-* qtproject-github-mirror-script
-* qtpurchasing
-* qtqa
-* qtqa-gerrit
-* qtqa-gerrit-plugin-replication
-* qtqa-release-testing
-* qtqa-sysadmin
-* qtqa-testconfig
-* qtquick1
-* qtquickcontrols
-* qtquickcontrols-tizen
-* qtquickcontrols2
+    * installer-framework
+    * learning-guides
+    * ministro
+    * mt-cross-tools
+    * playground-alignedtimer
+    * playground-mimetypes
+    * playground-qt-creator-plugin-gammaray
+    * playground-qt-creator-plugin-scripting
+    * playground-qtaudio3d
+    * playground-qtjsonstream
+    * playground-qtmirserver
+    * playground-qtmock-ng
+    * playground-qtprocessmanager
+    * playground-qtqmlandroid
+    * playground-qtremoteobjects
+    * playground-qtsystemtest
+    * playground-scenegraph
+    * playground-uihelpers
+    * pyside-apiextractor
+    * pyside-generatorrunner
+    * pyside-pyside
+    * pyside-pyside-setup
+    * pyside-pyside-tools
+    * pyside-shiboken
+    * qlalr
+    * qt
+    * qt-apps-gammaray-plugin-qtivi
+    * qt-apps-neptune-appstore
+    * qt-apps-neptune-ui
+    * qt-apps-qmllive
+    * qt-apps-snowshoe
+    * qt-creator
+    * qt-labs-cinematic3d
+    * qt-labs-gimp-qmlexporter
+    * qt-labs-jira2gv
+    * qt-labs-jom
+    * qt-labs-messagingframework
+    * qt-labs-photoshop-qmlexporter
+    * qt-labs-qbs
+    * qt-labs-qml-presentation-system
+    * qt-labs-qsettings-refactor
+    * qt-labs-qt3d-editor
+    * qt-labs-qt5-everywhere-demo
+    * qt-labs-qtaddonmimetype
+    * qt-labs-qtd3d12window
+    * qt-labs-qtest-qml
+    * qt-labs-qtquickcl
+    * qt-labs-qtscriptgenerator
+    * qt-labs-qtsensehat
+    * qt-labs-talk-schedule
+    * qt-labs-umlquick
+    * qt-labs-vstools
+    * qt-labs-weather-app
+    * qt-mobility
+    * qt-solutions
+    * qt3d
+    * qt5
+    * qtactiveqt
+    * qtandroidextras
+    * qtapplicationmanager
+    * qtbase
+    * qtcanvas3d
+    * qtcharts
+    * qtchooser
+    * qtconnectivity
+    * qtdatavis3d
+    * qtdeclarative
+    * qtdeclarative-render2d
+    * qtdeclarative-testsuites
+    * qtdoc
+    * qtdocgallery
+    * qtenginio
+    * qtfeedback
+    * qtftp
+    * qtgamepad
+    * qtgraphicaleffects
+    * qthttp
+    * qtimageformats
+    * qtivi
+    * qtjsbackend
+    * qtjsondb
+    * qtlocation
+    * qtmacextras
+    * qtmodeling
+    * qtmultimedia
+    * qtopcua
+    * qtpim
+    * qtproject-github-mirror-script
+    * qtpurchasing
+    * qtqa
+    * qtqa-gerrit
+    * qtqa-gerrit-plugin-replication
+    * qtqa-release-testing
+    * qtqa-sysadmin
+    * qtqa-testconfig
+    * qtquick1
+    * qtquickcontrols
+    * qtquickcontrols-tizen
+    * qtquickcontrols2
 
 
 
