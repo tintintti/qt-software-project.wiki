@@ -6,8 +6,9 @@ This software fetches data from QT forum, git repositories of QT project and QT 
 
 Software was designed to be used by QT community manager, but it may interest other people related to QT project.
 
-You can find the software deployed in [heroku](http://qt-community-stats.herokuapp.com)
-     http://qt-community-stats.herokuapp.com
+You can find the software deployed in [heroku](http://qt-community-stats.herokuapp.com)-
+
+`http://qt-community-stats.herokuapp.com`
 
 To install it yourself, read through [installation guide](https://github.com/tintintti/qt-software-project/wiki/Installation).
 
