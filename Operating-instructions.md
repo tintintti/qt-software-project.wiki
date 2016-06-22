@@ -6,6 +6,7 @@
 
 ## Detailed instructions
 Log in using username: tunnus and password: passu.
+
 You can find charts on forum, git and gerrit data under Data charts.
 
 ### Forum data charts
