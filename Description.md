@@ -4,7 +4,7 @@ Pies and bars.
 
 ## For who?
 
-For Tero
+Tero
 
 ## What technologies does it use?
 
