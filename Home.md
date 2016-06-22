@@ -1,4 +1,7 @@
-Welcome to the qt-software-project wiki!
+# Wiki
+
+## Welcome
+
 
 [Heroku page](http://qt-community-stats.herokuapp.com)
 
