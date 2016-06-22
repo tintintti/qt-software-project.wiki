@@ -2,7 +2,9 @@
 
 ## Git-data
 
+### Diagram
 
+![Yay](https://s31.postimg.org/qcdo8aywb/Git_1.png)
 
 ### Origin and extraction tools
 
