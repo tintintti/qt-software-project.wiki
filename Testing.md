@@ -7,6 +7,7 @@ We used Rspec for unit testing and Cucumber for  on-site functionalities.
 Run tests from command line with commands:
 
 `bundle exec rspec spec`
+
 `bundle exec cucumber`
 
 # Links
