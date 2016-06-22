@@ -9,3 +9,5 @@ After cloning repository run `bundle install`
 You may need to run `bundle install --without production` due to incompatibility errors with PostgreSQL gem `pg`
 
 # Deployment
+
+Software is deployed in [heroku](http://qt-community-stats.herokuapp.com/).
