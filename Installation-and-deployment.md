@@ -16,4 +16,4 @@ Software is deployed in [heroku](http://qt-community-stats.herokuapp.com/). Inst
 
 Software can be run localling with
 
-  rails s
+     rails s
