@@ -44,7 +44,11 @@ Data from Qt's forum (forum.qt.io) is downloaded via the forum's API. The class 
 
 ### Description
 
-Git-data consists of Repositories, Authors and Commits. Each commit
+Git-data consists of Repositories, Authors and Commits. Each commit is linked to an Author and a Repository, each Author and Repository are linked to 0 or more commits. This is also done in the ActiveRecord database level.
+
+Commits have a column timestamp which is an UNIX stamp.
+
+Commits of authors with same e-mail address or name were linked to a single author. Authors with no commits were then deleted. This means that if a user had several e-mails data might have e-mail that was used long time ago. This also causes data to be inconsistent if there were many authors with the same name or email and the actual person using the Github profile was different.
 
 ### Diagram
 
