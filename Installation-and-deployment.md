@@ -19,3 +19,13 @@ Software can be run locally with
      rails s
 
 and opening `localhost:3000` in your web browser.
+
+### Configuring database
+
+Database with data fetched 6/2016 can be used. Run the following commands
+
+     mv db/test.sqlite3 db/development.sqlite3
+
+If you want to fetch the data yourself, you can do
+
+***TO BE MADE***
