@@ -7,3 +7,5 @@ After cloning repository run `bundle install`
 ##### Mac OSX
 
 You may need to run `bundle install --without production` due to incompatibility errors with PostgreSQL gem `pg`
+
+# Deployment
