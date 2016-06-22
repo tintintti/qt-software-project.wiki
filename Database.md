@@ -19,6 +19,17 @@ Post
 
 Timestamps (not UNIX) are the following columns
 
+Topic
+* timestamp
+* lastposttime
+
+Post
+* timestamp
+
+User 
+* lastonline
+
+Index-column in Post-table can be used to determine the position of the Post in the Topic-chain. Indexing starts from 0.
 
 
 ### Diagram
