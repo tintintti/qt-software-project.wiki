@@ -56,6 +56,13 @@ Commits of authors with same e-mail address or name were linked to a single auth
 
 ### Origin and extraction tools
 
+Git-data was loaded using `ParseGitStats`-class. Method `load_git_repos` gets 100 repositories from QT-project Github profile and clones them, removing all files listable with bash command `ls`. Method `iterate_over_qt_projects` was used with parameter `db` to extract the data to the database. Afterwards method `link_similar_authors_and_their_commits` was run.
+
+To do the same, you need to create `qt-projects` directory to the root of the software. After that you may run
+1. ParseGitStats.load_git_repos
+2. ParseGitStats.iterate_over_qt_projects "db"
+3. ParseGitStats.link_similar_authors_and_their_commits
+
 Git data was derived from the following repositories of [QT-project](https://github.com/qtproject) using GitStats generator of TomGi <https://github.com/tomgi/git_stats>.
   
 * education-course-materials
