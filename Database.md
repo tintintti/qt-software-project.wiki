@@ -7,8 +7,7 @@
 ![yay again](https://s32.postimg.org/iy225wm6t/Forum.png)
 
 ### Origin and extraction tools
-
-Kirjottakaa te jotka osaatte niin tänne jotain! 
+Data from Qt's forum (forum.qt.io) is downloaded via the forum's API. The class ParseTopics is used to download the data and save it in the database. Use the method ParseTopics.fetch_and_save_newest_topics(n) from Rails console to save forum data to the database. The heroku site has ~1000 topics worth of data in the database.
 
 ## Git-data
 
