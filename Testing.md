@@ -21,11 +21,10 @@ Run tests from command line with commands:
 
 ## Tests source code
 
-RSpec:
-https://github.com/tintintti/qt-software-project/tree/master/spec
 
-Cucumber:
-https://github.com/tintintti/qt-software-project/tree/master/features
+[Rspec](https://github.com/tintintti/qt-software-project/tree/master/spec)
+
+[Cucumber](https://github.com/tintintti/qt-software-project/tree/master/features)
 
 
 
