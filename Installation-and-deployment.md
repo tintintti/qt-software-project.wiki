@@ -14,7 +14,7 @@ Software is deployed in [heroku](http://qt-community-stats.herokuapp.com/). Inst
 
 ## Local deployment
 
-Software can be run localling with
+Software can be run locally with
 
      rails s
 
