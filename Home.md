@@ -1,5 +1,7 @@
 Welcome to the qt-software-project wiki!
 
+[Heroku page](http://qt-community-stats.herokuapp.com)
+
 [Installation guide](https://github.com/tintintti/qt-software-project/wiki/Installation)
 
 [Operating instructions](https://github.com/tintintti/qt-software-project/wiki/Operating-instructions)
