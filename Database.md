@@ -42,6 +42,10 @@ Data from Qt's forum (forum.qt.io) is downloaded via the forum's API. The class 
 
 ## Git-data
 
+### Description
+
+Git-data consists of Repositories, Authors and Commits. Each commit
+
 ### Diagram
 
 ![Yay](https://s31.postimg.org/qcdo8aywb/Git_1.png)
