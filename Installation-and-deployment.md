@@ -17,3 +17,5 @@ Software is deployed in [heroku](http://qt-community-stats.herokuapp.com/). Inst
 Software can be run localling with
 
      rails s
+
+and opening `localhost:3000` in your web browser.
