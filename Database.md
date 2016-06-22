@@ -10,8 +10,7 @@ Even though tables have IDs such as User ID and Post ID, they are not linked in 
 
 INT can be converted to boolean in following cases by formula 0 --> false, 1 --> true
 
-Topic
-* isQuestion
+Topic* isQuestion
 * isSolved
 
 Post
