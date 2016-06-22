@@ -2,6 +2,10 @@
 
 We used Rspec for unit testing, Cucumber for on-site functionalities and Codeclimate.com for automated code review.
 
+### Rspec
+We use [Mocha](https://github.com/freerange/mocha) with RSpec for stubbing.
+
+
 ## Running tests
 
 Run tests from command line with commands:
