@@ -166,3 +166,6 @@ Git data was derived from the following repositories of [QT-project](https://git
 * qtquickcontrols
 * qtquickcontrols-tizen
 * qtquickcontrols2
+
+##Model diagram
+![ButWhy](https://github.com/tintintti/qt-software-project/blob/master/doc/models_complete.png)
