@@ -169,3 +169,11 @@ Git data was derived from the following repositories of [QT-project](https://git
 
 ##Database diagram
 ![ButWhy](https://github.com/tintintti/qt-software-project/blob/master/doc/models_complete.png)
+
+## Gerrit-data
+
+### Description
+
+Gerrit-data consists of Owner, Change, Code Review, Sanity Review and Message models. Each of these instances are parsed from JSON presentation of a single change. 
+
+Change, code review, sanity review and message have a single, unique owner linked to them. Detailed presentation in database diagram.
