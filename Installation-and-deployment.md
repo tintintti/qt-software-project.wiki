@@ -10,4 +10,10 @@ You may need to run `bundle install --without production` due to incompatibility
 
 # Deployment
 
-Software is deployed in [heroku](http://qt-community-stats.herokuapp.com/).
+Software is deployed in [heroku](http://qt-community-stats.herokuapp.com/). Instructions for heroku are found [here](https://devcenter.heroku.com/articles/git)
+
+## Local deployment
+
+Software can be run localling with
+
+  rails s
