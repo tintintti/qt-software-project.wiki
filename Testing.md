@@ -1,6 +1,6 @@
 ## Overview
 
-We used Rspec for unit testing, Cucumber for on-site functionalities and Codeclimate.com for automated test coverage etc. analysis.
+We used Rspec for unit testing, Cucumber for on-site functionalities and Codeclimate.com for automated code review.
 
 ## Running tests
 
