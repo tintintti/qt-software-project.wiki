@@ -14,19 +14,19 @@ INT can be converted to boolean in following cases by formula 0 --> false, 1 -->
 * isQuestion
 * isSolved
 
-Post
+##### Post
 * edited (even though it is a string)
 
 Timestamps (not UNIX) are the following columns
 
-Topic
+##### Topic
 * timestamp
 * lastposttime
 
-Post
+##### Post
 * timestamp
 
-User 
+##### User 
 * lastonline
 
 Index-column in Post-table can be used to determine the position of the Post in the Topic-chain. Indexing starts from 0.
