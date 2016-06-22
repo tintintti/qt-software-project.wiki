@@ -1,8 +1,8 @@
 ## Overview
 
-We used Rspec for unit testing, Cucumber for on-site functionalities and Codeclimate.com for automated code review.
+We used RSpec for unit testing, Cucumber for on-site functionalities and Codeclimate.com for automated code review.
 
-### Rspec
+### RSpec
 We use [Mocha](https://github.com/freerange/mocha) with RSpec for stubbing.
 
 
@@ -21,7 +21,7 @@ Run tests from command line with commands:
 
 ## Tests source code
 
-Rspec:
+RSpec:
 https://github.com/tintintti/qt-software-project/tree/master/spec
 
 Cucumber:
