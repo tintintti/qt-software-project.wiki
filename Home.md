@@ -1,6 +1,10 @@
 # Wiki
 
-## Welcome
+## QT Software Project
+
+This software fetches data from QT forum, git repositories of QT project and QT Gerrit. It visualizes the most important data by using NV3D. PostgreSQL is used by default in Heroku.
+
+Software was designed to be used by QT community manager, but it may interest other people related to QT project.
 
 
 [Heroku page](http://qt-community-stats.herokuapp.com)
