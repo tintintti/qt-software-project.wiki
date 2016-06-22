@@ -15,6 +15,15 @@ Run tests from command line with commands:
 [![Test Coverage](https://codeclimate.com/github/tintintti/qt-software-project/badges/coverage.svg)](https://codeclimate.com/github/tintintti/qt-software-project/coverage)
 
 
+## Tests source code
+
+Rspec:
+https://github.com/tintintti/qt-software-project/tree/master/spec
+
+Cucumber:
+https://github.com/tintintti/qt-software-project/tree/master/features
+
+
 
 ## Links
 http://rspec.info/
