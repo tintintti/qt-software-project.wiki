@@ -2,11 +2,31 @@
 
 ## Forum-data
 
+### Description
+
+Forum data consists of Posts, Topics and Users. Each topic has one or more posts and a user, each post was posted by a user. User is not linked to anything.
+
+Even though tables have IDs such as User ID and Post ID, they are not linked in the database level. You can use the IDs to connect objects together manually though.
+
+INT can be converted to boolean in following cases by formula 0 --> false, 1 --> true
+
+Topic
+* isQuestion
+* isSolved
+
+Post
+* edited (even though it is a string)
+
+Timestamps (not UNIX) are the following columns
+
+
+
 ### Diagram
 
 ![yay again](https://s32.postimg.org/iy225wm6t/Forum.png)
 
 ### Origin and extraction tools
+
 Data from Qt's forum (forum.qt.io) is downloaded via the forum's API. The class ParseTopics is used to download the data and save it in the database. Use the method ParseTopics.fetch_and_save_newest_topics(n) from Rails console to save forum data to the database. The heroku site has ~1000 topics worth of data in the database.
 
 ## Git-data
@@ -119,7 +139,6 @@ Git data was derived from the following repositories of [QT-project](https://git
 * qtquickcontrols
 * qtquickcontrols-tizen
 * qtquickcontrols2
-
 
 
 
