@@ -177,3 +177,16 @@ Git data was derived from the following repositories of [QT-project](https://git
 Gerrit-data consists of Owner, Change, Code Review, Sanity Review and Message models. Each of these are parsed from JSON presentation of a single change. 
 
 Change, code review, sanity review and message have a single, unique owner linked to them. Detailed presentation in the database diagram.
+
+### Origin and extraction tools
+
+Gerrit-data is downloaded from Gerrit service hosted on https://codereview.qt-project.org/
+To download and save `n` Gerrit changes and related data use
+
+`ParseGerritData.fetch_and_save_changes_data(n)`
+
+To do the same to changes with status `MERGED` use
+
+`ParseGerritData.fetch_and_save_merged_changes(n)`
+
+Source for ParseGerritData is [here](https://github.com/tintintti/qt-software-project/blob/master/lib/parse_gerrit_data.rb)
