@@ -1,6 +1,6 @@
 ## Overview
 
-We used RSpec for unit testing, Cucumber for on-site functionalities and Codeclimate.com for automated code review.
+We used RSpec for unit testing, Jasmine for javascript, Cucumber for on-site functionalities and Codeclimate.com for automated code review.
 
 ### RSpec
 We use [Mocha](https://github.com/freerange/mocha) with RSpec for stubbing.
@@ -24,6 +24,8 @@ Run tests from command line with commands:
 
 [Rspec](https://github.com/tintintti/qt-software-project/tree/master/spec)
 
+[Jasmine](https://github.com/tintintti/qt-software-project/tree/master/spec/javascripts/tests)
+
 [Cucumber](https://github.com/tintintti/qt-software-project/tree/master/features)
 
 
@@ -34,6 +36,8 @@ http://rspec.info/
 https://cucumber.io/
 
 https://codeclimate.com/
+
+http://jasmine.github.io/
 
 
 
