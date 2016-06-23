@@ -1,14 +1,14 @@
 # Wiki
 
-## QT Software Project
+## Qt Software Project
 
-This software fetches data from QT forum, git repositories of QT project and QT Gerrit. It visualizes the most important data by using NVD3. PostgreSQL is used by default in Heroku.
+This software fetches data from Qt forum, git repositories of Qt project and Qt Gerrit. It visualizes the most important data by using NVD3. PostgreSQL is used by default in Heroku.
 
-Software was designed to be used by QT community manager, but it may interest other people related to QT project.
+Software was designed to be used by Qt community manager, but it may interest other people related to Qt project.
 
 You can find the software deployed in [heroku](http://qt-community-stats.herokuapp.com).
 
-`http://qt-community-stats.herokuapp.com`
+http://qt-community-stats.herokuapp.com
 
 To install it yourself, read through [installation guide](https://github.com/tintintti/qt-software-project/wiki/Installation).
 
