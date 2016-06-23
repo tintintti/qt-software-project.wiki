@@ -1,6 +1,7 @@
 # Data Handling
 
 ## Forum data
+Collection of topics (jsons) gathered from numerous API requests to https://forum.qt.io/. 
 
 [self.fetch_and_save_newest_topics(n)](https://github.com/tintintti/qt-software-project/blob/master/lib/parse_topics.rb)
 #### User postcounts
