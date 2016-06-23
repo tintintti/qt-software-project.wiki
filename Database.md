@@ -181,6 +181,7 @@ Change, code review, sanity review and message have a single, unique owner linke
 ### Origin and extraction tools
 
 Gerrit-data is downloaded from Gerrit service hosted on https://codereview.qt-project.org/
+
 To download and save `n` Gerrit changes and related data use
 
 `ParseGerritData.fetch_and_save_changes_data(n)`
