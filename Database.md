@@ -182,7 +182,7 @@ Change, code review, sanity review and message have a single, unique owner linke
 
 Gerrit-data is downloaded from Gerrit service hosted on https://codereview.qt-project.org/
 
-To download and save `n` Gerrit changes and related data use
+To download and save `n` Gerrit changes and related data open rails console and run
 
 `ParseGerritData.fetch_and_save_changes_data(n)`
 
