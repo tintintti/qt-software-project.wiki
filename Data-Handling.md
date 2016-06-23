@@ -15,7 +15,9 @@ All unique email domains (e.g. gmail, hotmail, yahoo) are searched from the coll
 
 
 ## Git data
-
+#### Committers
+#### Committer domains
+#### Committers by activity
 ## Gerrit data
 ### Passed Changes
 A change is considered passed, when it has a message containing the phrase "Continuous Integration: Passed".
