@@ -14,6 +14,8 @@ Run tests from command line with commands:
 
 `bundle exec cucumber`
 
+`rake jasmine` and go to `localhost:8888` in your web browser
+
 ## Codeclimate
 [![Code Climate](https://codeclimate.com/github/tintintti/qt-software-project/badges/gpa.svg)](https://codeclimate.com/github/tintintti/qt-software-project)
 [![Test Coverage](https://codeclimate.com/github/tintintti/qt-software-project/badges/coverage.svg)](https://codeclimate.com/github/tintintti/qt-software-project/coverage)
@@ -24,7 +26,7 @@ Run tests from command line with commands:
 
 [Rspec](https://github.com/tintintti/qt-software-project/tree/master/spec)
 
-[Jasmine](https://github.com/tintintti/qt-software-project/tree/master/spec/javascripts/tests)
+[Jasmine](https://github.com/tintintti/qt-software-project/tree/master/spec/javascripts)
 
 [Cucumber](https://github.com/tintintti/qt-software-project/tree/master/features)
 
@@ -37,7 +39,7 @@ https://cucumber.io/
 
 https://codeclimate.com/
 
-http://jasmine.github.io/
+http://jasmine.github.io/2.4/introduction.html
 
 
 
