@@ -167,9 +167,6 @@ Git data was derived from the following repositories of [QT-project](https://git
 * qtquickcontrols-tizen
 * qtquickcontrols2
 
-##Database diagram
-![ButWhy](https://github.com/tintintti/qt-software-project/blob/master/doc/models_complete.png)
-
 ## Gerrit-data
 
 ### Description
@@ -191,3 +188,6 @@ To do the same to changes with status `MERGED` use
 `ParseGerritData.fetch_and_save_merged_changes(n)`
 
 Source for ParseGerritData is [here](https://github.com/tintintti/qt-software-project/blob/master/lib/parse_gerrit_data.rb)
+
+##Database diagram
+![ButWhy](https://github.com/tintintti/qt-software-project/blob/master/doc/models_complete.png)
