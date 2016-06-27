@@ -15,9 +15,14 @@ All unique email domains (e.g. gmail, hotmail, yahoo) are searched from the coll
 
 
 ## Git data
-#### Committers
-#### Committer domains
-#### Committers by activity
+Git-data was loaded using ParseGitStats-class. Method load_git_repos gets 100 repositories from QT-project Github profile and clones them, removing all files listable with bash command ls. Method iterate_over_qt_projects was used with parameter db to extract the data to the database. Afterwards method link_similar_authors_and_their_commits was run.
+
+To do the same, you need to create qt-projects directory to the root of the software. After that you may run
+
+ParseGitStats.load_git_repos
+ParseGitStats.iterate_over_qt_projects "db"
+ParseGitStats.link_similar_authors_and_their_commits
+
 ## Gerrit data
 ### Passed Changes
 A change is considered passed, when it has a message containing the phrase "Continuous Integration: Passed".
