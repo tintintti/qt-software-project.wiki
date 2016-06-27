@@ -26,6 +26,4 @@ Database with data fetched 6/2016 can be used. Run the following commands
 
      mv db/test.sqlite3 db/development.sqlite3
 
-If you want to fetch the data yourself, you can do
-
-***TO BE MADE***
+If you want to fetch the data yourself, see instructions under [Database](https://github.com/tintintti/qt-software-project/wiki/Database)
