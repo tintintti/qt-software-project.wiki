@@ -14,8 +14,6 @@ To install it yourself, read through [the installation guide](https://github.com
 
 [The operating instructions](https://github.com/tintintti/qt-software-project/wiki/Operating-instructions) have further information on how the software is used.
 
-![package diagram](https://raw.githubusercontent.com/tintintti/qt-software-project/master/doc/package_diagram.png)
-
 # LICENSE
 
     QT-software-project is free software: you can redistribute it and/or modify
