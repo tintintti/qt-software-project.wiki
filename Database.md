@@ -190,4 +190,4 @@ To do the same to changes with status `MERGED` use
 Source for ParseGerritData is [here](https://github.com/tintintti/qt-software-project/blob/master/lib/parse_gerrit_data.rb)
 
 ##Database diagram
-![ButWhy](https://github.com/tintintti/qt-software-project/blob/master/doc/models_complete.png)
+![Database diagram](https://github.com/tintintti/qt-software-project/blob/master/doc/models_complete.png)
